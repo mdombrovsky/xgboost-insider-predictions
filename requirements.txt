@@ -1,0 +1,9 @@
+sqlalchemy
+numpy
+pandas
+scipy
+psycopg2-binary
+pyarrow
+scikit-learn
+xgboost
+optuna
