@@ -1,0 +1,8 @@
+# Project data and outputs
+/data/
+/sec_tables_import.sql
+
+# Local Python environment and bytecode
+/.venv/
+__pycache__/
+*.py[cod]
